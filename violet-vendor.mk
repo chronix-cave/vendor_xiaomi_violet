@@ -508,7 +508,7 @@ PRODUCT_PACKAGES += \
     libsdm-colormgr-algo \
     libsdm-diag \
     libsdm-disp-vndapis \
-    libsdmextension \
+    libsdmextension_qti \
     libsdsprpc \
     libsoc_helper \
     libssd \
